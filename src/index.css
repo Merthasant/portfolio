@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Domine:wght@400..700&family=Ledger&family=National+Park:wght@200..800&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Teko:wght@300..700&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --font-ledger: "Ledger", serif;
+  --color-background: hsl(180, 20%, 90%); /* abu-biru lembut */
+  --color-primary: hsl(183, 20%, 50%); /* toska lebih kalem */
+  --color-secondary: hsl(183, 15%, 38%); /* toska tua kalem */
+  --color-accent: hsl(185, 25%, 65%); /* biru pastel lembut */
+
+  --color-muted: hsl(183, 10%, 75%); /* abu toska lembut */
+  --color-danger: hsl(0, 50%, 55%); /* merah hangat lembut */
+  --color-success: hsl(150, 25%, 45%); /* hijau olive pastel */
+
+  --shadow-theme: 0 4px 12px hsla(183, 20%, 30%, 0.12);
+}
+
+.dark {
+  --color-background: hsl(190, 20%, 12%);
+  --color-primary: hsl(183, 25%, 65%);
+  --color-secondary: hsl(183, 20%, 55%);
+  --color-accent: hsl(185, 25%, 60%);
+
+  --color-muted: hsl(183, 10%, 25%);
+  --color-danger: hsl(0, 65%, 65%);
+  --color-success: hsl(150, 30%, 60%);
+
+  --shadow-theme: 0 4px 12px hsla(0, 0%, 0%, 0.35);
+}
+
+.shadow-theme {
+  box-shadow: var(--shadow-theme);
+}
